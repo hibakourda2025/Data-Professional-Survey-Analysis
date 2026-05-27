@@ -49,6 +49,21 @@ Le dashboard est organisé en **4 pages** :
 - Permet une analyse **drill-down** multicritère pour identifier les combinaisons les plus rémunératrices
 
 ---
+## 📸 Aperçu du Dashboard
+
+### Page KPIs
+![KPIs](images/KPIs.png)
+
+### Vue Générale — Salaires & Satisfaction
+![Dashboard 1](images/Dashboard1.png)
+
+### Priorités & Diversité
+![Dashboard 2](images/Dashboard2.png)
+
+### Decomposition Tree — Analyse des Salaires
+![Dashboard 3](images/Dashboard3.png)
+
+---
 
 ## 💡 Key Insights — Ce que les données révèlent
 
@@ -96,22 +111,6 @@ Le dashboard est organisé en **4 pages** :
 ### 🌍 Diversité ethnique
 - Les répondants **"White or Caucasian"** et **"Asian or Asian American"** représentent les deux groupes les plus importants.
 - Les profils **"Black or African American"** et **"Hispanic or Latino"** restent sous-représentés dans les données, reflétant un enjeu réel de diversité dans le secteur tech.
-
----
-
-## 📸 Aperçu du Dashboard
-
-### Page KPIs
-![KPIs](images/KPIs.png)
-
-### Vue Générale — Salaires & Satisfaction
-![Dashboard 1](images/Dashboard1.png)
-
-### Priorités & Diversité
-![Dashboard 2](images/Dashboard2.png)
-
-### Decomposition Tree — Analyse des Salaires
-![Dashboard 3](images/Dashboard3.png)
 
 ---
 
